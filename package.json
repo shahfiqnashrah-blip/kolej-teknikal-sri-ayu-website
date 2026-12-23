@@ -1,0 +1,17 @@
+{
+  "name": "kolej-teknikal-sri-ayu-website",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Laman web rasmi Kolej Teknikal Sri Ayu (KTSA), Kampar, Perak — pembina statik ringan dengan sokongan artikel Markdown.",
+  "scripts": {
+    "build": "ENV=production BASE_PATH= node scripts/build.mjs",
+    "build:staging": "ENV=staging BASE_PATH=/ktsa-staging node scripts/build.mjs",
+    "check": "ENV=production BASE_PATH= node scripts/verify.mjs",
+    "check:staging": "ENV=staging BASE_PATH=/ktsa-staging node scripts/verify.mjs",
+    "dev": "ENV=production BASE_PATH= node scripts/build.mjs && npx -y serve dist -l 4173"
+  },
+  "dependencies": {
+    "marked": "^15.0.0"
+  }
+}

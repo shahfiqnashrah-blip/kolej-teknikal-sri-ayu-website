@@ -1,0 +1,39 @@
+name: Deploy Staging (ktsa-staging)
+
+on:
+  push:
+    branches:
+      - staging
+  workflow_dispatch:
+
+jobs:
+  build-and-deploy-staging:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout staging branch
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build staging site
+        run: npm run build:staging
+
+      - name: Verify staging build
+        run: npm run check:staging
+
+      - name: Deploy dist/ to ktsa-staging repository
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          deploy_key: ${{ secrets.STAGING_DEPLOY_KEY }}
+          external_repository: shahfiqnashrah-blip/ktsa-staging
+          publish_branch: main
+          publish_dir: ./dist
+          force_orphan: true
+          commit_message: 'deploy(staging): ${{ github.sha }}'

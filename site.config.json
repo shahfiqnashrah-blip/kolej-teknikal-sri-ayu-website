@@ -1,0 +1,42 @@
+{
+  "name": "Kolej Teknikal Sri Ayu",
+  "shortName": "KTSA",
+  "tagline": "Kolej Teknikal Sri Ayu, Kampar",
+  "prodUrl": "https://ktsa.edu.my",
+  "stagingUrl": "https://shahfiqnashrah-blip.github.io/ktsa-staging",
+  "phoneDisplay": "05-466 5949",
+  "phoneHref": "tel:+6054665949",
+  "email": "kolej_sriayu@yahoo.com",
+  "address": "Lot 79, Jalan Perdana 3, Taman Kampar Perdana, 31900 Kampar, Perak",
+  "addressLines": [
+    "Lot 79, Jalan Perdana 3,",
+    "Taman Kampar Perdana,",
+    "31900 Kampar, Perak"
+  ],
+  "hours": "Isnin – Jumaat, 8:30 pagi – 5:30 petang",
+  "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=100064108056510",
+    "instagram": "https://www.instagram.com/kolej_teknikalsriayu/",
+    "tiktok": "https://www.tiktok.com/@ktsa.tvet"
+  },
+  "ga4Id": "G-6MXXCMYV94",
+  "googleSiteVerification": "PkvAA36Pz5pyZ2dY4ucNIhTT2vYJQstn7NlEDLMuZLM",
+  "enquiryEndpoint": "https://script.google.com/macros/s/AKfycbwpiNZp_hffxRYZ732Wl7Yz6uTrN2_yGhAHy79iuSWeOnWUI6-HSZ-mpGj_zk9uA__H/exec",
+  "whatsapp": {
+    "enabled": true,
+    "number": "",
+    "prefillText": "Salam KTSA, saya ingin bertanya mengenai program SKM di Kolej Teknikal Sri Ayu.",
+    "fallbackPath": "/hubungi.html"
+  },
+  "aduan": {
+    "formEnabled": false,
+    "endpoint": "",
+    "statusNotice": "Borang aduan dalam talian sedang berada dalam mod persediaan (pra-aktif) dan akan dibuka secara rasmi sebaik sahaja Pegawai Bertanggungjawab (PIC) Aduan dilantik oleh pengurusan KTSA."
+  },
+  "accreditation": {
+    "jpkCode": "[Menunggu Pengesahan Pejabat]",
+    "validityPeriod": "[Menunggu Pengesahan Pejabat]",
+    "hrdCorpStatus": "[Menunggu Pengesahan Pejabat]"
+  },
+  "lastUpdated": "23 Disember 2026"
+}

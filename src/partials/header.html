@@ -1,0 +1,82 @@
+<div class="top-bar">
+  <div class="container">
+    <div class="top-links">
+      <a class="top-item" href="{{phoneHref}}">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.8 21 3 13.2 3 3.6c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.3 1.1L6.6 10.8Z"/></svg>
+        <span>{{phoneDisplay}}</span>
+      </a>
+      <a class="top-item" href="mailto:{{email}}">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+        <span>{{email}}</span>
+      </a>
+      <span class="top-item top-hours">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+        <span>{{hours}}</span>
+      </span>
+    </div>
+    <div class="top-social">
+      <a href="{{socialFacebook}}" target="_blank" rel="noopener" aria-label="Facebook KTSA"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9h2.5V6H14c-1.9 0-3.5 1.6-3.5 3.5V11H8v3h2.5v7H14v-7h2.3l.4-3H14V9.6c0-.4.2-.6.6-.6Z" fill="currentColor" stroke="none"/></svg></a>
+      <a href="{{socialInstagram}}" target="_blank" rel="noopener" aria-label="Instagram KTSA"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="{{socialTiktok}}" target="_blank" rel="noopener" aria-label="TikTok KTSA"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3v10.5a3.5 3.5 0 1 1-3-3.46V7a6.5 6.5 0 1 0 6 6.48V9.8a6 6 0 0 0 3 .8V7.6a4 4 0 0 1-3-1.4A4 4 0 0 1 17 3h-2Z" fill="currentColor" stroke="none"/></svg></a>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="{{base}}/index.html" class="brand" aria-label="Laman Utama Kolej Teknikal Sri Ayu">
+      <img src="{{base}}/img/logo/logo.png" alt="Logo Kolej Teknikal Sri Ayu" class="logo-mark" width="52" height="52">
+      <div class="brand-text">
+        <div class="name">KTSA</div>
+        <div class="tagline">{{siteTagline}}</div>
+      </div>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+      <ul>
+        <li class="{{navActive_utama}}"><a href="{{base}}/index.html">Utama</a></li>
+        <li class="has-dropdown {{navActive_tentang}}">
+          <a href="{{base}}/pengenalan.html" aria-haspopup="true">Tentang KTSA <span class="caret" aria-hidden="true">▾</span></a>
+          <ul class="dropdown">
+            <li><a href="{{base}}/pengenalan.html">Profil &amp; Pentauliahan</a></li>
+            <li><a href="{{base}}/pengenalan.html#visi-misi">Visi &amp; Misi</a></li>
+            <li><a href="{{base}}/pengajar.html">Kepakaran Pengajar</a></li>
+            <li><a href="{{base}}/pencapaian.html">Pencapaian &amp; Alumni</a></li>
+            <li><a href="{{base}}/pengenalan.html#carta-organisasi">Carta Organisasi</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown {{navActive_program}}">
+          <a href="{{base}}/program.html" aria-haspopup="true">Program <span class="caret" aria-hidden="true">▾</span></a>
+          <ul class="dropdown">
+            <li><a href="{{base}}/program.html">Semua Program SKM</a></li>
+            <li><a href="{{base}}/program.html#automotif">Automotif SKM Tahap 3</a></li>
+            <li><a href="{{base}}/program.html#penyaman-udara">Penyaman Udara SKM Tahap 3</a></li>
+            <li><a href="{{base}}/program.html#elektrik">Elektrik SKM Tahap 2 &amp; 3</a></li>
+            <li><a href="{{base}}/program.html#yuran">Struktur Yuran</a></li>
+            <li><a href="{{base}}/daftar.html#bantuan-kewangan">Bantuan Kewangan</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown {{navActive_kampus}}">
+          <a href="{{base}}/fasiliti.html" aria-haspopup="true">Kampus &amp; Industri <span class="caret" aria-hidden="true">▾</span></a>
+          <ul class="dropdown">
+            <li><a href="{{base}}/fasiliti.html">Fasiliti &amp; Bengkel</a></li>
+            <li><a href="{{base}}/fasiliti.html#penginapan">Penginapan Asrama</a></li>
+            <li><a href="{{base}}/industri.html">Kerjasama Industri</a></li>
+          </ul>
+        </li>
+        <li class="{{navActive_berita}}"><a href="{{base}}/berita/index.html">Berita &amp; Hebahan</a></li>
+        <li class="has-dropdown {{navActive_hubungi}}">
+          <a href="{{base}}/hubungi.html" aria-haspopup="true">Hubungi <span class="caret" aria-hidden="true">▾</span></a>
+          <ul class="dropdown">
+            <li><a href="{{base}}/hubungi.html">Hubungi Kami &amp; Lokasi</a></li>
+            <li><a href="{{base}}/daftar.html">Cara Memohon &amp; FAQ</a></li>
+            <li><a href="{{base}}/aduan.html">Saluran Aduan Rasmi</a></li>
+          </ul>
+        </li>
+        <li class="nav-cta"><a href="{{base}}/daftar.html" class="btn btn-gold btn-sm">Daftar Sekarang</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
